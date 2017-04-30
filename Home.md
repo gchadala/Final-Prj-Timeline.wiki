@@ -1,11 +1,11 @@
-#Create a geodatabase
+##Create a geodatabase
 import arcpy
 from arcpy import env
 
 #arcpy.CreateFileGDB_management("E:\Final_python\Output", "timeline.gdb")
 
 
-#Building the Mosaic Datasets for 1860, 1880, 1895, 1902 & 1903
+##Building the Mosaic Datasets for 1860, 1880, 1895, 1902 & 1903
 import arcpy
 arcpy.env.workspace = "E:\Final_python\Output"
 
@@ -21,7 +21,7 @@ waveLength = ""
 #arcpy.CreateMosaicDataset_management(gdbName, mdName, sr, numBands, pixelType, waveLength)
 
 
-#Adding Raster to Mosaic Dataset for the years 1860, 1880, 1895, 1902 & 1903
+##Adding Raster to Mosaic Dataset for the years 1860, 1880, 1895, 1902 & 1903
 import arcpy
 arcpy.env.workspace = "E:\Final_python"
 
@@ -48,7 +48,7 @@ forcesr = "NO_FORCE_SPATIAL_REFERENCE"
 #arcpy.AddRastersToMosaicDataset_management(mdname, rastType, inputPath, updateCs, updatebnd, updateovr, maxlevel, maxcs, maxdim, spatialref, inputdatafilter, subfolder, duplicates, pyramids, calStatistics, thumbnails, caption, forcesr)
 
 
-#Create Master Mosaic Dataset
+##Create Master Mosaic Dataset
 gdbName = r"E:\Final_python\Output\timeline.gdb"
 mdName = "stltime"
 sr = "102696 "
@@ -58,5 +58,5 @@ productDef = "NATURAL_COLOR_RGB"
 waveLength = ""
 
 #arcpy.CreateMosaicDataset_management(gdbName, mdName, sr, numBands, pixelType, waveLength)
-#Mosaic Raster Datasets are added to the Master through ArcCatalog
+##Mosaic Raster Datasets are added to the Master through ArcCatalog
 #Through ArcCatalog I made the master dataset into a temporal version to showcase the rasters of all five periods for St. Louis City
