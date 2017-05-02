@@ -1,2 +1,2 @@
 ![1960](https://raw.githubusercontent.com/gbrunner/Final-Prj-Timeline/a54c6db4/1860.jpg)
-[1[1860](http://vc.lib.harvard.edu/vc/deliver/vcFullRecord?collection=maps&_collection=maps&inoId=3474&numCount=10&dispQry=raster image in (Title) and st. louis in (Anywhere) &searchHistoryNumber=5&recordNumber=4&method=view&searchtype=reissue)
+[Link](http://vc.lib.harvard.edu/vc/deliver/vcFullRecord?collection=maps&_collection=maps&inoId=3474&numCount=10&dispQry=raster image in (Title) and st. louis in (Anywhere) &searchHistoryNumber=5&recordNumber=4&method=view&searchtype=reissue)
