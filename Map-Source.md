@@ -1,2 +1,1 @@
-([Harvard](http://hcl.harvard.edu/libraries/maps/digitalmaps/))
-![Harvard Site](http://hcl.harvard.edu/libraries/maps/digitalmaps/)
+![Harvard](C:\Users\gchadala\Desktop\GIS5090\Week_15\Harvard.png)
